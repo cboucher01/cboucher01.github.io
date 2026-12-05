@@ -24,7 +24,7 @@ September 2019–May 2023
 
 ### Customer Service Specialist
 
-Siegfried USA, LLC
+Siegfried USA, LLC  
 May 2026–Present
 
 - Coordinate with an international team to ensure on-time and in-full delivery of active pharmaceutical ingredients, including imports and exports.
