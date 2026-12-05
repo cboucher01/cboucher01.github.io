@@ -9,14 +9,14 @@ toc: true
 
 **University of Illinois Urbana-Champaign**  
 MS in Library and Information Science (ALA-accredited)  
-GPA: 4.0
-Expected Graduation: December 2027
+GPA: 4.0  
+Expected Graduation: December 2027  
 
 **Bryn Mawr College**  
 Bachelor of Arts in Russian and History  
 Magna cum laude with departmental honors  
-GPA: 3.92 
-September 2019–May 2023
+GPA: 3.92  
+September 2019–May 2023  
 
 ---
 
