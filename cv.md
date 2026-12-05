@@ -9,28 +9,38 @@ toc: true
 
 **University of Illinois Urbana-Champaign**  
 MS in Library and Information Science (ALA-accredited)  
-Expected Graduation: May 2027
+GPA: 4.0
+Expected Graduation: December 2027
 
 **Bryn Mawr College**  
 Bachelor of Arts in Russian and History  
 Magna cum laude with departmental honors  
-GPA: 3.92 / 4.0  
+GPA: 3.92 
 September 2019–May 2023
 
 ---
 
 ## Professional Experience
 
+### Customer Service Specialist
+
+Siegfried USA, LLC
+May 2026–Present
+
+- Coordinate with an international team to ensure on-time and in-full delivery of active pharmaceutical ingredients, including imports and exports.
+- Maintain records of all orders received, ensuring they are complete, organized, and findable in both physical and digital formats.
+- Communicate with customers in a timely and professional manner.
+
 ### Educational and Scholarly Technology Assistant
 
 Library and Information Technology Services, Bryn Mawr College  
-August 2023–Present
+August 2023–May 2026
 
-- Lead the design and development of digital publications, exhibitions, and collections.
-- Deliver workshops on web development, user experience, digital accessibility, and AI literacy for faculty, students, and staff.
-- Consult on digital scholarship, instructional design, and open educational resource projects, including project planning, tool selection, metadata, and sustainability.
-- Create workflows and documentation for faculty research projects and IT knowledge bases, supporting inclusive and ethical digital practices.
-- Supervise and mentor student workers, coordinating hiring, payroll, and training.
+- Led the design and development of digital publications, exhibitions, and collections.
+- Delivered workshops on web development, user experience, digital accessibility, and AI literacy for faculty, students, and staff.
+- Consulted on digital scholarship, instructional design, and open educational resource projects, including project planning, tool selection, metadata, and sustainability.
+- Created workflows and documentation for faculty research projects and IT knowledge bases, supporting inclusive and ethical digital practices.
+- Supervised and mentored student workers, coordinating hiring, payroll, and training.
 
 ### Digital Scholarship Project Assistant
 
@@ -66,6 +76,7 @@ May 2022–August 2022
 
 ## Presentations
 
+- "Games for Pedagogy and Research," Digital Scholarship Research Institute, Swarthmore College, May 2026
 - “Using Static IIIF for Digital Scholarship: the Paul Thomas Annotated Project,” code{4}lib, March 2026
 - “Intro to Static Sites: Sustainable web design with Jekyll,” Institute for Liberal Arts Digital Scholarship (ILiADS), June 2025
 - “Critical Digital Editions,” Association for Computers and the Humanities (ACH) Conference, June 2023
@@ -88,10 +99,10 @@ May 2022–August 2022
 
 ## Skills
 
-- **Digital Scholarship & AI:** AI bot construction, AI ethics, digital accessibility, digital publishing, digital exhibits, text analysis, metadata, digital preservation, open educational resources, data visualization, GIS, project management, copyright  
+- **Digital Scholarship & AI:** AI prompt engineering and bot construction, AI ethics, digital accessibility, digital publishing, digital exhibits, text analysis, metadata, open educational resources, data visualization, project management, copyright  
 - **Natural Languages:** English (native), Russian (advanced)  
 - **Computer Languages:** Python, HTML, CSS, JavaScript, Liquid  
-- **Platforms & Tools:** Moodle, Omeka, Scalar, GitHub, CollectionBuilder, IIIF, Adobe Creative Suite, Reclaim, Domain of One’s Own, TimelineJS, Zotero, Photoshop, Audacity, OpenRefine  
+- **Platforms & Tools:** Moodle, WordPress, Omeka, Scalar, GitHub, CollectionBuilder, IIIF, Adobe Creative Suite, Domain of One’s Own, Audacity, OpenRefine, SAP
 
 ---
 
